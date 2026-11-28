@@ -43,7 +43,7 @@ The scan excerpts on the home page and the `--help` text in `/docs` are real out
 the published CLI. Refreshing them is a deliberate act:
 
 ```sh
-pnpm --filter site-tools capture-proof        # installs relvet@<package.json version> from npm, runs it with an empty cache
+pnpm --filter site-tools capture-proof        # installs @quavia/relvet@<package.json version> from npm, runs it with an empty cache
 pnpm --filter site-tools build                # puts the capture into the pages
 git diff site/ site-tools/proof/              # review, then commit
 ```

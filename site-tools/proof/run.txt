@@ -1,4 +1,4 @@
-Relvet 0.2.0 · test/fixtures/sbom/cyclonedx.json (cyclonedx) · 1.5s
+Relvet 0.2.0 · test/fixtures/sbom/cyclonedx.json (cyclonedx) · 1.7s
 
 EU Cyber Resilience Act: LIKELY APPLIES
   You make a firmware/hardware product available on the EU market as part of a

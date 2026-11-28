@@ -128,8 +128,8 @@
             <div class="section-body">
               <h1>CLI reference</h1>
               <p class="intro">
-                Everything <code>npx relvet</code> does, on one page. The help
-                text is captured from relvet
+                Everything <code>npx @quavia/relvet</code> does, on one page.
+                The help text is captured from relvet
                 <span data-proof="cli-version">0.2.0</span>; the JSON field list
                 is generated from the published schema.
               </p>
@@ -165,17 +165,17 @@
                 needs Node.js&nbsp;26 or later.
               </p>
               <figure class="code-block">
-                <pre><code>npx relvet                               # scan the lockfile in the current directory
-npx relvet --path ./apps/web             # another directory, or a lockfile path
-npx relvet --sbom firmware.cdx.json      # CycloneDX SBOM (firmware, non-npm projects)
-npx relvet --json &gt; relvet.json       # machine-readable report</code></pre>
+                <pre><code>npx @quavia/relvet                           # scan the lockfile in the current directory
+npx @quavia/relvet --path ./apps/web         # another directory, or a lockfile path
+npx @quavia/relvet --sbom firmware.cdx.json  # CycloneDX SBOM (firmware, non-npm projects)
+npx @quavia/relvet --json &gt; relvet.json      # machine-readable report</code></pre>
               </figure>
               <p>
                 In CI, give the three CRA answers as flags and pick a failure
                 threshold:
               </p>
               <figure class="code-block">
-                <pre><code>npx relvet --non-interactive --eu-distribution yes --commercial yes --product-type app --fail-on kev</code></pre>
+                <pre><code>npx @quavia/relvet --non-interactive --eu-distribution yes --commercial yes --product-type app --fail-on kev</code></pre>
               </figure>
               <p>
                 Prompts are skipped when <code>--json</code> or
@@ -197,7 +197,7 @@ npx relvet --json &gt; relvet.json       # machine-readable report</code></pre>
               <figure class="docs-terminal" aria-labelledby="help-caption">
                 <div class="run-cell">
                   <!-- generated:docs-help -->
-                  <pre><code><span class="t-p" aria-hidden="true">$ </span>npx relvet --help
+                  <pre><code><span class="t-p" aria-hidden="true">$ </span>npx @quavia/relvet --help
 Usage: relvet [options]
 
 Check dependencies for known and actively exploited vulnerabilities, and screen
@@ -1392,7 +1392,9 @@ Not legal advice.</code></pre>
                 >GitHub</a
               >
             </li>
-            <li><a href="https://www.npmjs.com/package/relvet">npm</a></li>
+            <li>
+              <a href="https://www.npmjs.com/package/@quavia/relvet">npm</a>
+            </li>
             <li>
               <a
                 href="https://github.com/quaviabusiness-stack/relvet/blob/main/schema/report-v1.schema.json"

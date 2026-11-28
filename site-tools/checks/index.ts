@@ -69,7 +69,7 @@ function checkProof(): void {
   // Row 1 starts with the command (two lines); row 7 ends with `$ echo $?` and the code.
   const first = rows[0]!.split('\n');
   const command = `${first[0]}\n${first[1]}`;
-  const expectedCommand = `$ npx relvet ${meta.args.slice(0, 2).join(' ')} \\\n    ${meta.args.slice(2).join(' ')}`;
+  const expectedCommand = `$ npx @quavia/relvet ${meta.args.slice(0, 2).join(' ')} \\\n    ${meta.args.slice(2).join(' ')}`;
   if (command !== expectedCommand)
     fail('proof: the command on the page is not the captured command');
   rows[0] = first.slice(2).join('\n');
@@ -99,7 +99,7 @@ function checkProof(): void {
 
   const docs = page('docs.html');
   const helpText = codeText(region(docs, 'docs-help'));
-  if (helpText !== `$ npx relvet --help\n${help.replace(/\n$/, '')}`)
+  if (helpText !== `$ npx @quavia/relvet --help\n${help.replace(/\n$/, '')}`)
     fail(
       'proof: the help text on /docs differs from site-tools/proof/help.txt',
     );

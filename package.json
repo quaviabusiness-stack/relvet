@@ -1,5 +1,5 @@
 {
-  "name": "relvet",
+  "name": "@quavia/relvet",
   "version": "0.2.0",
   "description": "Find known and actively exploited (CISA KEV) vulnerabilities in your dependencies and screen EU Cyber Resilience Act applicability. Not legal advice.",
   "license": "MIT",

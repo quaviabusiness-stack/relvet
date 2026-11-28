@@ -7,28 +7,28 @@ Run one command in your project and within seconds learn:
 3. which of them are **actively exploited** (CISA KEV), ranked by exploit likelihood (FIRST EPSS).
 
 ```sh
-npx relvet
+npx @quavia/relvet
 ```
 
 The CRA screen is a transparent, rule-based first pass. It is **not legal advice**.
 
 ## Status and requirements
 
-Node.js 26 LTS (26.13.0 pinned for development) and pnpm 12.16.1. Published on npm as [`relvet`](https://www.npmjs.com/package/relvet).
+Node.js 26 LTS (26.13.0 pinned for development) and pnpm 12.16.1. Published on npm as [`@quavia/relvet`](https://www.npmjs.com/package/@quavia/relvet); the installed command is `relvet`. (npm refuses the unscoped name `relvet` as too similar to an existing package.)
 
 ## Usage
 
 ```sh
-npx relvet                               # scan the lockfile in the current directory
-npx relvet --path ./apps/web             # another directory, or a lockfile path
-npx relvet --sbom firmware.cdx.json      # CycloneDX SBOM (firmware, non-npm projects)
-npx relvet --json > relvet.json       # machine-readable report
+npx @quavia/relvet                           # scan the lockfile in the current directory
+npx @quavia/relvet --path ./apps/web         # another directory, or a lockfile path
+npx @quavia/relvet --sbom firmware.cdx.json  # CycloneDX SBOM (firmware, non-npm projects)
+npx @quavia/relvet --json > relvet.json      # machine-readable report
 ```
 
 In CI, give the three CRA answers as flags and pick a failure threshold:
 
 ```sh
-npx relvet --non-interactive --eu-distribution yes --commercial yes --product-type app --fail-on kev
+npx @quavia/relvet --non-interactive --eu-distribution yes --commercial yes --product-type app --fail-on kev
 ```
 
 | Flag                         | Meaning                                                                                |
@@ -197,9 +197,9 @@ Use the pinned Node and pnpm versions and run `pnpm lint`, `pnpm typecheck`, `pn
 
 ## Publishing setup
 
-1. Create an npm account, confirm name availability, and obtain publish access to `relvet` (or your fallback scope).
+1. Create an npm account, confirm name availability, and obtain publish access to `@quavia/relvet` (the `@quavia` scope belongs to the `quavia` npm account).
 2. The public repository is [quaviabusiness-stack/relvet](https://github.com/quaviabusiness-stack/relvet), and its URL is configured in `package.json`. If you fork it or choose another owner or repository name, update that metadata to match its actual case-sensitive path. This metadata is required for npm provenance; the publish workflow checks it before publishing.
-3. **First release of `relvet`: publish manually.** Trusted publishing can only be configured for a package that already exists on npm, so the first version is published from your machine. Set the build variables in the same shell, so telemetry and the waitlist link are embedded (`npm publish` rebuilds through `prepack`):
+3. **First release of `@quavia/relvet`: publish manually.** Trusted publishing can only be configured for a package that already exists on npm, so the first version is published from your machine. Set the build variables in the same shell, so telemetry and the waitlist link are embedded (`npm publish` rebuilds through `prepack`):
 
    ```powershell
    npm login
@@ -212,9 +212,9 @@ Use the pinned Node and pnpm versions and run `pnpm lint`, `pnpm typecheck`, `pn
    npm publish --access public
    ```
 
-   Use the same values as the repository variables in step 5. Then tag that commit (`v0.2.0`) and push the tag only after step 4 is done, or the publish workflow will fail on the version that already exists.
+   Use the same values as the repository variables in step 5. Do not push a `v0.2.0` tag: it would start the publish workflow, which fails because that version already exists. Release tags start with the next version.
 
-4. **Then configure trusted publishing** ([npm docs](https://docs.npmjs.com/trusted-publishers)), so later releases need no npm token in GitHub: on npmjs.com, open the `relvet` package → **Settings** → **Trusted Publisher** → **GitHub Actions**, enter owner `quaviabusiness-stack`, repository `relvet`, workflow `publish.yml` (no environment), and tick **Allow npm publish** (only staged publishing is allowed by default, and `npm publish` then fails with E404). The workflow's `id-token: write` permission lets npm verify the run.
+4. **Then configure trusted publishing** ([npm docs](https://docs.npmjs.com/trusted-publishers)), so later releases need no npm token in GitHub: on npmjs.com, open the `@quavia/relvet` package → **Settings** → **Trusted Publisher** → **GitHub Actions**, enter owner `quaviabusiness-stack`, repository `relvet`, workflow `publish.yml` (no environment), and tick **Allow npm publish** (only staged publishing is allowed by default, and `npm publish` then fails with E404). The workflow's `id-token: write` permission lets npm verify the run.
 5. Set the repository variables `RELVET_SUPABASE_URL`, `RELVET_SUPABASE_ANON_KEY` and `RELVET_WAITLIST_URL` (see Telemetry and Waitlist link). Unset variables produce a build without telemetry or CTA. During the transition the build scripts and workflows fall back to the variable names used before 0.2.0.
 6. For later releases, run the checks, update the package version, and push a matching version tag such as `v0.2.1`. The publish workflow reruns the checks, builds with the variables above, checks that the bundle embeds the telemetry settings when they are set, and runs `npm publish --provenance --access public`.
 

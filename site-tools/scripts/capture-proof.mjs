@@ -8,7 +8,7 @@
 //
 //   pnpm --filter site-tools capture-proof            # version from package.json
 //   pnpm --filter site-tools capture-proof 0.1.3      # a specific published version
-//   pnpm --filter site-tools capture-proof --tarball ../relvet-0.2.0.tgz
+//   pnpm --filter site-tools capture-proof --tarball ../quavia-relvet-0.2.0.tgz
 //                                     # a packed build (`pnpm pack`), for a
 //                                     # version that is not on npm yet
 //
@@ -63,18 +63,18 @@ for (const name of ['NO_COLOR', 'FORCE_COLOR', 'CI', 'NODE_OPTIONS'])
 
 // Install the published package from the npm registry into a scratch
 // directory (npm checks the registry's integrity hash) and run its entry
-// point directly, which is what `npx relvet@<version>` runs. With --tarball,
+// point directly, which is what `npx @quavia/relvet@<version>` runs. With --tarball,
 // install that packed build instead and record its own integrity hash.
 const prefix = mkdtempSync(join(tmpdir(), 'relvet-proof-'));
 // An empty cache of its own, so every response comes from the network now.
 env.RELVET_CACHE_DIR = join(prefix, 'cache');
 const install = spawnSync(
-  `npm install --prefix "${prefix}" --no-audit --no-fund --ignore-scripts "${tarball ?? `relvet@${version}`}"`,
+  `npm install --prefix "${prefix}" --no-audit --no-fund --ignore-scripts "${tarball ?? `@quavia/relvet@${version}`}"`,
   { cwd: prefix, env, encoding: 'utf8', shell: true },
 );
 if (install.status !== 0)
   throw new Error(`npm install failed:\n${install.stderr}`);
-const installed = join(prefix, 'node_modules/relvet');
+const installed = join(prefix, 'node_modules/@quavia/relvet');
 const installedVersion = JSON.parse(
   readFileSync(join(installed, 'package.json'), 'utf8'),
 ).version;
@@ -85,7 +85,7 @@ const lock = JSON.parse(
 );
 const integrity = tarball
   ? `sha512-${createHash('sha512').update(readFileSync(tarball)).digest('base64')}`
-  : lock.packages?.['node_modules/relvet']?.integrity;
+  : lock.packages?.['node_modules/@quavia/relvet']?.integrity;
 if (!integrity) throw new Error('No registry integrity hash for the package.');
 const entry = join(installed, 'dist/cli.js');
 
@@ -145,12 +145,12 @@ writeFileSync(
   join(out, 'meta.json'),
   `${JSON.stringify(
     {
-      package: `relvet@${version}`,
+      package: `@quavia/relvet@${version}`,
       ...(tarball && { source: 'packed build (not from the npm registry)' }),
       cliVersion: version,
       integrity,
       capturedAt,
-      shownCommand: ['npx', 'relvet', ...ARGS].join(' '),
+      shownCommand: ['npx', '@quavia/relvet', ...ARGS].join(' '),
       args: ARGS,
       exitCode: text.exitCode,
       jsonExitCode: json.exitCode,
