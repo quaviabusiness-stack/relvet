@@ -136,7 +136,7 @@ const lineHtml = (line: string) => segmentsToHtml(ansiSegments(line));
 /** The command as the page shows it, wrapped after the input argument. */
 export function commandLines(meta: ProofMeta): [string, string] {
   const [first = '', second = '', ...rest] = meta.args;
-  return [`npx relvet ${first} ${second} \\`, `    ${rest.join(' ')}`];
+  return [`npx @quavia/relvet ${first} ${second} \\`, `    ${rest.join(' ')}`];
 }
 
 const pre = (html: string, className?: string) =>
@@ -497,6 +497,6 @@ export function captureDate(proof: Proof): string {
 /** The --help capture for /docs. */
 export function helpRegion(proof: Proof): string {
   return pre(
-    `${PROMPT}npx relvet --help\n${escapeHtml(proof.help.replace(/\n$/, ''))}`,
+    `${PROMPT}npx @quavia/relvet --help\n${escapeHtml(proof.help.replace(/\n$/, ''))}`,
   );
 }

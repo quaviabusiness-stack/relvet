@@ -258,8 +258,8 @@ function cliHint(label: string, detected?: DetectedInput): string {
     detected === 'cyclonedx' ||
     (!detected && /\.json$/i.test(label) && label !== 'package-lock.json')
   )
-    return `npx relvet --sbom ${shellWord(label)}`;
-  return `npx relvet --path ${shellWord(label)}`;
+    return `npx @quavia/relvet --sbom ${shellWord(label)}`;
+  return `npx @quavia/relvet --path ${shellWord(label)}`;
 }
 
 function shellWord(word: string): string {
@@ -322,7 +322,7 @@ async function readInput(
     showInputError(
       `${what} is ${bytes(size)}. The browser scanner reads files up to 32 MB. ${
         origin === 'pasted'
-          ? 'Save it to a file and scan it with the CLI: npx relvet --path <file>'
+          ? 'Save it to a file and scan it with the CLI: npx @quavia/relvet --path <file>'
           : `Scan it with the CLI: ${cliHint(label)}`
       }`,
     );
@@ -342,7 +342,7 @@ async function readInput(
       showInputError(
         `Reading ${origin === 'pasted' ? 'the pasted text' : label} took longer than 20 seconds and was stopped. ${
           origin === 'pasted'
-            ? 'Save it to a file and scan it with the CLI: npx relvet --path <file>'
+            ? 'Save it to a file and scan it with the CLI: npx @quavia/relvet --path <file>'
             : `Scan it with the CLI: ${cliHint(label)}`
         }`,
       );
@@ -794,7 +794,7 @@ function terminalCommand(current: Parsed, assessment: CraAssessment): string {
       ({ id, answer }) =>
         `--${id === 'euDistribution' ? 'eu-distribution' : id === 'productType' ? 'product-type' : 'commercial'} ${answer}`,
     );
-  return ['npx relvet', input, '--non-interactive', ...flags].join(' ');
+  return ['npx @quavia/relvet', input, '--non-interactive', ...flags].join(' ');
 }
 
 function banner(title: string, text: string): Child {

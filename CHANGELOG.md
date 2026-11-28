@@ -1,11 +1,12 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-11-28)
 
 ### Renamed: Vulnpilot is now Relvet
 
-The project, npm package and command are now `relvet` (`npx relvet`). The
-repository moved to
+The project and its command are now `relvet`. The npm package is
+`@quavia/relvet` (`npx @quavia/relvet`), because npm refuses the unscoped name
+as too similar to an existing package. The repository moved to
 [quaviabusiness-stack/relvet](https://github.com/quaviabusiness-stack/relvet)
 and the website to [relvet.vercel.app](https://relvet.vercel.app). The
 `vulnpilot` package on npm receives no further releases.

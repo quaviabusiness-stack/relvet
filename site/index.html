@@ -81,7 +81,7 @@
             "publisher": { "@id": "https://relvet.vercel.app/#org" },
             "sameAs": [
               "https://github.com/quaviabusiness-stack/relvet",
-              "https://www.npmjs.com/package/relvet"
+              "https://www.npmjs.com/package/@quavia/relvet"
             ]
           },
           {
@@ -267,12 +267,16 @@
                 <div class="command">
                   <code
                     ><span class="command-prompt" aria-hidden="true">$ </span
-                    >npx relvet</code
+                    >npx @quavia/relvet</code
                   >
-                  <button class="copy" type="button" data-copy="npx relvet">
+                  <button
+                    class="copy"
+                    type="button"
+                    data-copy="npx @quavia/relvet"
+                  >
                     <span class="copy-label">Copy</span
                     ><span class="visually-hidden">
-                      the command npx relvet</span
+                      the command npx @quavia/relvet</span
                     >
                   </button>
                 </div>
@@ -298,7 +302,7 @@
                 <!-- generated:proof-hero -->
                 <pre
                   class="term-cmd"
-                ><code><span class="ln c1"><span class="t-p" aria-hidden="true">$ </span>npx relvet --sbom test/fixtures/sbom/cyclonedx.json \
+                ><code><span class="ln c1"><span class="t-p" aria-hidden="true">$ </span>npx @quavia/relvet --sbom test/fixtures/sbom/cyclonedx.json \
 </span><span class="ln c2">    --non-interactive --eu-distribution yes --commercial yes --product-type firmware</span></code></pre>
                 <pre
                   class="term-out"
@@ -792,7 +796,7 @@ jobs:
         with:
           node-version: 26
       - run: >-
-          npx --yes relvet@<span data-proof="cli-version">0.2.0</span>
+          npx --yes @quavia/relvet@<span data-proof="cli-version">0.2.0</span>
           --non-interactive
           --eu-distribution yes
           --commercial yes
@@ -868,7 +872,7 @@ jobs:
             <div class="figure-item">
               <dt>Scan time</dt>
               <dd>
-                <span data-proof="scan-time">1.5</span
+                <span data-proof="scan-time">1.7</span
                 ><span class="figure-unit">s</span>
               </dd>
             </div>
@@ -893,9 +897,9 @@ jobs:
                 <div class="run-row run-first run-blank">
                   <div class="run-cell">
                     <!-- generated:proof-run-1 -->
-                    <pre><code><span class="t-p" aria-hidden="true">$ </span>npx relvet --sbom test/fixtures/sbom/cyclonedx.json \
+                    <pre><code><span class="t-p" aria-hidden="true">$ </span>npx @quavia/relvet --sbom test/fixtures/sbom/cyclonedx.json \
     --non-interactive --eu-distribution yes --commercial yes --product-type firmware
-<span class="t-b">Relvet 0.2.0</span><span class="t-d"> · test/fixtures/sbom/cyclonedx.json (cyclonedx) · 1.5s</span>
+<span class="t-b">Relvet 0.2.0</span><span class="t-d"> · test/fixtures/sbom/cyclonedx.json (cyclonedx) · 1.7s</span>
 </code></pre>
                     <!-- /generated:proof-run-1 -->
                   </div>
@@ -1337,7 +1341,7 @@ Actively exploited      <span class="t-r">2</span> <span class="t-d">(CISA KEV)<
               <h3>You’re on the list</h3>
               <p>
                 We’ll email you when there is something to try. Until then,
-                <code>npx relvet</code> works today.
+                <code>npx @quavia/relvet</code> works today.
               </p>
             </div>
           </div>
@@ -1466,9 +1470,11 @@ Actively exploited      <span class="t-r">2</span> <span class="t-d">(CISA KEV)<
                 ><span class="command-prompt" aria-hidden="true">$ </span>npx
                 relvet</code
               >
-              <button class="copy" type="button" data-copy="npx relvet">
+              <button class="copy" type="button" data-copy="npx @quavia/relvet">
                 <span class="copy-label">Copy</span
-                ><span class="visually-hidden"> the command npx relvet</span>
+                ><span class="visually-hidden">
+                  the command npx @quavia/relvet</span
+                >
               </button>
             </div>
           </div>
@@ -1523,7 +1529,9 @@ Actively exploited      <span class="t-r">2</span> <span class="t-d">(CISA KEV)<
                 >GitHub</a
               >
             </li>
-            <li><a href="https://www.npmjs.com/package/relvet">npm</a></li>
+            <li>
+              <a href="https://www.npmjs.com/package/@quavia/relvet">npm</a>
+            </li>
             <li>
               <a
                 href="https://github.com/quaviabusiness-stack/relvet/blob/main/schema/report-v1.schema.json"
