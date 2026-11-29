@@ -1,9 +1,8 @@
 {
   "package": "@quavia/relvet@0.2.0",
-  "source": "packed build (not from the npm registry)",
   "cliVersion": "0.2.0",
-  "integrity": "sha512-SMVrmvLHo/8XpPpmgUpchXGrz2dcIpDnHd9/mjLS+TbsPf4X466gXns0dJy4aViCxIdEpbc/Tzd9g/9D5LRrTg==",
-  "capturedAt": "2026-11-28T11:49:51.499Z",
+  "integrity": "sha512-UviYWTG0bhvWYp6omysH/g1V2PIb2tcBxNqCkrCoxMQSDdw/quO4hDpJBu6fSeT5WAsIfuq2FMHwvh6efuvLYw==",
+  "capturedAt": "2026-11-29T12:02:50.430Z",
   "shownCommand": "npx @quavia/relvet --sbom test/fixtures/sbom/cyclonedx.json --non-interactive --eu-distribution yes --commercial yes --product-type firmware",
   "args": [
     "--sbom",
@@ -18,12 +17,12 @@
   ],
   "exitCode": 1,
   "jsonExitCode": 1,
-  "wallMs": 1722,
+  "wallMs": 1941,
   "cache": "empty (fresh network responses)",
   "node": "v26.13.0",
   "sha256": {
-    "run.ansi": "5f80d9bd30251fd1f949c7d328d96f38510911fd09314ed6d160fe0a388ca506",
-    "run.json": "380bda24fbb11ca5686e5a5ca6f690e8c0a7cd24a38bfcba5ea8d7d3b2c4de65",
+    "run.ansi": "fc812e522341b892c3be0646da3d01f9e4546c7fdfdfeae6999d3ab1622dc9d4",
+    "run.json": "24058ec63f8af6827def26398f1f57972018d24d986b192a0958297c4e6fdf8f",
     "help.txt": "6c5a67ebe8a401849e858ed400cbc80c2ac088d71d37f21c17411e837d69ac5b"
   }
 }
