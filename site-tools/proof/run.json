@@ -4,8 +4,8 @@
     "name": "relvet",
     "version": "0.2.0"
   },
-  "generatedAt": "2026-11-28T11:49:51.411Z",
-  "durationMs": 24,
+  "generatedAt": "2026-11-29T12:02:50.361Z",
+  "durationMs": 25,
   "mock": false,
   "input": {
     "format": "cyclonedx",
@@ -107,7 +107,7 @@
         "cve": "CVE-2021-44228",
         "score": 0.99999,
         "percentile": 1,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
@@ -159,7 +159,7 @@
         "cve": "CVE-2021-45046",
         "score": 0.99978,
         "percentile": 0.99989,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2021-45046",
@@ -205,7 +205,7 @@
         "cve": "CVE-2021-45105",
         "score": 0.99999,
         "percentile": 0.99995,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2021-45105",
@@ -251,7 +251,7 @@
         "cve": "CVE-2021-44832",
         "score": 0.97906,
         "percentile": 0.99944,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2021-44832",
@@ -295,7 +295,7 @@
         "cve": "CVE-2021-23337",
         "score": 0.20608,
         "percentile": 0.98058,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
@@ -338,8 +338,8 @@
       "epss": {
         "cve": "CVE-2020-28500",
         "score": 0.07424,
-        "percentile": 0.95202,
-        "date": "2026-11-27"
+        "percentile": 0.95204,
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
@@ -383,8 +383,8 @@
       "epss": {
         "cve": "CVE-2026-21441",
         "score": 0.03904,
-        "percentile": 0.91054,
-        "date": "2026-11-27"
+        "percentile": 0.91057,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-38jv-5279-wg99",
@@ -422,8 +422,8 @@
       "epss": {
         "cve": "CVE-2025-13465",
         "score": 0.03453,
-        "percentile": 0.89788,
-        "date": "2026-11-27"
+        "percentile": 0.89791,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
@@ -466,8 +466,8 @@
       "epss": {
         "cve": "CVE-2026-4800",
         "score": 0.03063,
-        "percentile": 0.88365,
-        "date": "2026-11-27"
+        "percentile": 0.88368,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
@@ -508,8 +508,8 @@
       "epss": {
         "cve": "CVE-2024-37891",
         "score": 0.01468,
-        "percentile": 0.74016,
-        "date": "2026-11-27"
+        "percentile": 0.74027,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-34jh-p97f-mpxf",
@@ -551,8 +551,8 @@
       "epss": {
         "cve": "CVE-2024-47081",
         "score": 0.01311,
-        "percentile": 0.70778,
-        "date": "2026-11-27"
+        "percentile": 0.70789,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/psf/requests/security/advisories/GHSA-9hjg-9r4m-mvj7",
@@ -595,8 +595,8 @@
       "epss": {
         "cve": "CVE-2026-34480",
         "score": 0.01233,
-        "percentile": 0.68968,
-        "date": "2026-11-27"
+        "percentile": 0.68979,
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2026-34480",
@@ -637,8 +637,8 @@
       "epss": {
         "cve": "CVE-2026-34479",
         "score": 0.00945,
-        "percentile": 0.59608,
-        "date": "2026-11-27"
+        "percentile": 0.59621,
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2026-34479",
@@ -679,8 +679,8 @@
       "epss": {
         "cve": "CVE-2025-68161",
         "score": 0.00791,
-        "percentile": 0.52926,
-        "date": "2026-11-27"
+        "percentile": 0.52935,
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2025-68161",
@@ -724,8 +724,8 @@
       "epss": {
         "cve": "CVE-2025-66471",
         "score": 0.00762,
-        "percentile": 0.51689,
-        "date": "2026-11-27"
+        "percentile": 0.51698,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-2xpw-w6gg-jr37",
@@ -767,8 +767,8 @@
       "epss": {
         "cve": "CVE-2025-66418",
         "score": 0.00762,
-        "percentile": 0.51689,
-        "date": "2026-11-27"
+        "percentile": 0.51698,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-gm62-xv2j-4w53",
@@ -806,8 +806,8 @@
       "epss": {
         "cve": "CVE-2025-50181",
         "score": 0.00584,
-        "percentile": 0.419,
-        "date": "2026-11-27"
+        "percentile": 0.41908,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-pq67-6m6q-mj2v",
@@ -845,8 +845,8 @@
       "epss": {
         "cve": "CVE-2026-34477",
         "score": 0.00521,
-        "percentile": 0.37645,
-        "date": "2026-11-27"
+        "percentile": 0.37648,
+        "date": "2026-11-28"
       },
       "references": [
         "https://nvd.nist.gov/vuln/detail/CVE-2026-34477",
@@ -887,8 +887,8 @@
       "epss": {
         "cve": "CVE-2026-97689",
         "score": 0.0044,
-        "percentile": 0.30176,
-        "date": "2026-11-27"
+        "percentile": 0.30175,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-vxq7-64xx-v4gw",
@@ -927,8 +927,8 @@
       "epss": {
         "cve": "CVE-2024-35195",
         "score": 0.00379,
-        "percentile": 0.23823,
-        "date": "2026-11-27"
+        "percentile": 0.23828,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/psf/requests/security/advisories/GHSA-9wx4-h78v-vm56",
@@ -969,8 +969,8 @@
       "epss": {
         "cve": "CVE-2026-44431",
         "score": 0.00339,
-        "percentile": 0.19799,
-        "date": "2026-11-27"
+        "percentile": 0.19813,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-qccp-gfcp-xxvc",
@@ -1007,8 +1007,8 @@
       "epss": {
         "cve": "CVE-2026-97687",
         "score": 0.00287,
-        "percentile": 0.13854,
-        "date": "2026-11-27"
+        "percentile": 0.13859,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-8988-9cw3-xx77",
@@ -1049,8 +1049,8 @@
       "epss": {
         "cve": "CVE-2026-25645",
         "score": 0.00223,
-        "percentile": 0.07582,
-        "date": "2026-11-27"
+        "percentile": 0.0758,
+        "date": "2026-11-28"
       },
       "references": [
         "https://github.com/psf/requests/security/advisories/GHSA-gc5v-m9x4-r6x2",
