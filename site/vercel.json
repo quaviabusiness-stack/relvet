@@ -5,6 +5,20 @@
   "functions": {
     "api/kev.mjs": { "maxDuration": 30 }
   },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "getvulnpilot.vercel.app" }],
+      "destination": "https://relvet.vercel.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "vulnpilot-olive.vercel.app" }],
+      "destination": "https://relvet.vercel.app/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
