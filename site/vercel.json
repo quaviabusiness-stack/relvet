@@ -7,15 +7,15 @@
   },
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [{ "type": "host", "value": "getvulnpilot.vercel.app" }],
-      "destination": "https://relvet.vercel.app/:path*",
+      "destination": "https://relvet.vercel.app/:path",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [{ "type": "host", "value": "vulnpilot-olive.vercel.app" }],
-      "destination": "https://relvet.vercel.app/:path*",
+      "destination": "https://relvet.vercel.app/:path",
       "permanent": true
     }
   ],
